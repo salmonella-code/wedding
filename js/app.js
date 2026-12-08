@@ -105,7 +105,7 @@ function initGuestName() {
 
   // 4. Update document title for personalization
   if (guestName !== "Tamu Undangan") {
-    document.title = `Undangan Pernikahan Arya & Sekar - Spesial untuk ${guestName}`;
+    document.title = `Pernikahan Salman & Ajeng - Spesial untuk ${guestName}`;
   }
 }
 
@@ -617,7 +617,7 @@ function initLinkGenerator() {
     resultBox.classList.remove("hidden");
 
     // Prepare polite WhatsApp message
-    const waText = `Kepada Yth. ${guest},\n\nTanpa mengurangi rasa hormat, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami:\n\n*The Wedding of Arya & Sekar*\n\nInformasi lengkap undangan dapat diakses melalui tautan berikut:\n${targetUrl}\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila berkenan hadir dan memberikan doa restu.\n\nTerima kasih.`;
+    const waText = `Kepada Yth. ${guest},\n\nTanpa mengurangi rasa hormat, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami:\n\n*Pernikahan Salman & Ajeng*\n\nInformasi lengkap undangan dapat diakses melalui tautan berikut:\n${targetUrl}\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila berkenan hadir dan memberikan doa restu.\n\nTerima kasih.`;
     waBtn.href = `https://api.whatsapp.com/send?text=${encodeURIComponent(waText)}`;
   });
 
